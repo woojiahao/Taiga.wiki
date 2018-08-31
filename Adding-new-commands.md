@@ -101,14 +101,17 @@ fun playCommands() = commands {
 }
 ```
 # Adding a new argument type
+## Structure
 All argument types in Taiga implement the interface [`Argument`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/Argument.kt) as well as override the `check` method which returns a [`ParseMap`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/ParseMap.kt) which holds the information about the attempt to parse the argument.
 
 Inside the `check` method, you will specify how the argument should be parsed and decide what constitutes a passing parse and a failing parse. When you decide on the passing/failing conditions, construct a ParseMap that handles each condition.
 
 Every argument type receives both the guild that the command was invoked in as well as the actual argument passed through the command.
 
+## Failing ParseMap
 When returning a failing ParseMap, set the `status` property of the ParseMap to `false` and supply an error message to be displayed to the user to inform them of the reason why the argument was invalid, you can use discord formatting to format this text and the formatting will show up in the error embed.
 
+## Passing ParseMap
 When returning a passing ParseMap, you only need to set the `parseValue` to the value after any modifications, in the following example, channel ids can be in the Discord rich format, and in that case, we will be stripping the original argument of that rich format and simply returning the raw channel id.
 
 ```kotlin
