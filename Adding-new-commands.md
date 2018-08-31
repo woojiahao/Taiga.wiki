@@ -46,6 +46,34 @@ fun playCommands() = commands {
 }
 ```
 
+## Specifying arguments
+By default, Taiga has several argument types available to her, and these include:
+
+1. [CategoryName](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/CategoryName.kt)
+2. [ChannelId](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/ChannelId.kt)
+3. [CommandName](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/CommandName.kt)
+4. [Integer](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/Integer.kt)
+5. [RoleId](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/RoleId.kt)
+6. [Sentence](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/Sentence.kt)
+7. [UserId](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/UserId.kt)
+8. [Word](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/types/Word.kt)
+
+To specify an argument, simply pass it to the command via the `expects` method
+```kotlin
+command("help") {
+    expects(CommandName())
+}
+```
+
+Some argument types can also take in optional arguments to create limits or ranges for the command
+```kotlin
+command("nuke") {
+    expects(Integer(lowerRange = 0, upperRange = 1))
+}
+```
+
+You can also create your own argument types, a guide for doing so can be found [here]()
+
 ## Retrieving command invocation information
 Each `Command` object holds onto the following pieces of information about the command invocation:
 
@@ -55,10 +83,10 @@ Each `Command` object holds onto the following pieces of information about the c
 * JDA - This is the JDA object and it can hold information about the bot, that is not just specific to the Guild
 * Input - These are the arguments that the user has specified for the command
 
-To access any of these pieces of information, you can use the helper functions: `getGuild()`, `getChannel()`, `getInvoker()`, `getJDA()` and `getArguments()` within the `command` function
+To access any of these pieces of information, you can use the helper functions: `getGuild()`, `getChannel()`, `getInvoker()`, `getJDA()` and `getArguments()` within the `command` function.
 
 ## Responding to the user
-When creating commands, you will be needing to respond to the user, thus a utility function has been made available to the `Command` object to respond to the user in the same message channel in which they invoked the command
+When creating commands, you will be needing to respond to the user, thus a utility function has been made available to the `Command` object to respond to the user in the same message channel in which they invoked the command.
 
 ```kotlin
 @CommandCategory
@@ -69,6 +97,35 @@ fun playCommands() = commands {
         execute {
             respond("You rolled a 6")
         }
+    }
+}
+```
+# Adding a new argument type
+All argument types in Taiga implement the interface [`Argument`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/Argument.kt) as well as override the `check` method which returns a [`ParseMap`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/arguments/ParseMap.kt) which holds the information about the attempt to parse the argument.
+
+Inside the `check` method, you will specify how the argument should be parsed and decide what constitutes a passing parse and a failing parse. When you decide on the passing/failing conditions, construct a ParseMap that handles each condition.
+
+Every argument type receives both the guild that the command was invoked in as well as the actual argument passed through the command.
+
+When returning a failing ParseMap, set the `status` property of the ParseMap to `false` and supply an error message to be displayed to the user to inform them of the reason why the argument was invalid, you can use discord formatting to format this text and the formatting will show up in the error embed.
+
+When returning a passing ParseMap, you only need to set the `parseValue` to the value after any modifications, in the following example, channel ids can be in the Discord rich format, and in that case, we will be stripping the original argument of that rich format and simply returning the raw channel id.
+
+```kotlin
+class ChannelId : Argument {
+    override fun check(guild: Guild, arg: String): ParseMap {
+	var toCheck = arg
+	if (arg.startsWith("<#") && arg.endsWith(">")) toCheck = arg.substring(2, arg.length - 1)
+
+	if (toCheck.toLongOrNull() == null) {
+		return ParseMap(false, "ID: **$toCheck** is not valid")
+	}
+
+	if (guild.getTextChannelById(toCheck) == null) {
+		return ParseMap(false, "Channel by the ID of **$toCheck** is not found")
+	}
+
+	return ParseMap(parseValue = toCheck)
     }
 }
 ```
