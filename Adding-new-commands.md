@@ -1,11 +1,10 @@
-# Adding new commands
 As Taiga is an open source bot, you are free to pull her source code, compile it for yourself and run it on your own machine or Heroku instance. 
 
 Taiga has a simple to use [command framework](https://github.com/woojiahao/Taiga/tree/master/src/main/kotlin/me/chill/commands/framework) to speed up external use that is heavily influenced by Fox#0001 [HotBot.](https://gitlab.com/Aberrantfox/hotbot)
 
 When adding a new command, you will have to decide if the command is in its own category or in an existing one. I will be covering the steps to add both a new category and command here.
 
-## Adding a new category
+# Adding a new category
 When adding a new command, you might find that the command does not fit the theme of any of the existing categories available, namely:
 
 * Administration
@@ -32,7 +31,7 @@ fun playCommands() = commands { name = "Play" }
 ```
 5. You have created a new command category called `Play` successfully, you are now ready to add new commands to this category
 
-## Adding a new command
+# Adding a new command
 All commands that are created will go within the `commands` lambda and follow the following syntax:
 ```kotlin
 @CommandCategory
@@ -47,7 +46,7 @@ fun playCommands() = commands {
 }
 ```
 
-### Retrieving command invocation information
+## Retrieving command invocation information
 Each `Command` object holds onto the following pieces of information about the command invocation:
 
 * Guild - This is the guild that the command was invoked in 
@@ -58,7 +57,7 @@ Each `Command` object holds onto the following pieces of information about the c
 
 To access any of these pieces of information, you can use the helper functions: `getGuild()`, `getChannel()`, `getInvoker()`, `getJDA()` and `getArguments()` within the `command` function
 
-### Responding to the user
+## Responding to the user
 When creating commands, you will be needing to respond to the user, thus a utility function has been made available to the `Command` object to respond to the user in the same message channel in which they invoked the command
 
 ```kotlin
