@@ -1,10 +1,10 @@
 # Command list
-1. [ping](https://github.com/woojiahao/Taiga/wiki/3.-Utility-Commands#ping)
-2. [help](https://github.com/woojiahao/Taiga/wiki/3.-Utility-Commands#help)
-3. [commands](https://github.com/woojiahao/Taiga/wiki/3.-Utility-Commands#commands)
-4. [invite](https://github.com/woojiahao/Taiga/wiki/3.-Utility-Commands#invite)
-5. [serverinfo](https://github.com/woojiahao/Taiga/wiki/3.-Utility-Commands#serverinfo)
-6. [source](https://github.com/woojiahao/Taiga/wiki/3.-Utility-Commands#source)
+1. [ping](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#ping)
+2. [help](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#help)
+3. [commands](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#commands)
+4. [invite](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#invite)
+5. [serverinfo](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#serverinfo)
+6. [source](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#source)
 
 ## ping
 ### Description
