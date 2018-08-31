@@ -1,8 +1,8 @@
 # Command list 
-1. [setjoin](https://github.com/woojiahao/Taiga/wiki/3.-Administration-Commands#setjoin)
-2. [setlog](https://github.com/woojiahao/Taiga/wiki/3.-Administration-Commands#setlog)
-3. [setsuggestion](https://github.com/woojiahao/Taiga/wiki/3.-Administration-Commands#setsuggestion)
-4. [setup](https://github.com/woojiahao/Taiga/wiki/3.-Administration-Commands#setup)
+1. [setjoin](https://github.com/woojiahao/Taiga/wiki/Administration-Commands#setjoin)
+2. [setlog](https://github.com/woojiahao/Taiga/wiki/Administration-Commands#setlog)
+3. [setsuggestion](https://github.com/woojiahao/Taiga/wiki/Administration-Commands#setsuggestion)
+4. [setup](https://github.com/woojiahao/Taiga/wiki/Administration-Commands#setup)
 
 ## setjoin
 ### Description
