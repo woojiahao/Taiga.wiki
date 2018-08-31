@@ -15,31 +15,24 @@ When adding a new command, you might find that the command does not fit the them
 If that is the case, you should create a new category to house similar commands so as to reduce the pollution of the other categories with unrelated commands:
 
 1. Add a new `.kt` file in the [`type`](https://github.com/woojiahao/Taiga/tree/master/src/main/kotlin/me/chill/commands/type) package, ideally, this class should follow the default naming convention of `<Category Name>Commands.kt`
-2. Inside the newly-created file, add a [function](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-function.html) and inside of the body of the function, call the [`commands`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/commands/framework/CommandContainer.kt#L33) function. This is a lambda, so you can use the special Kotlin syntax for [lambdas](https://kotlinlang.org/docs/reference/lambdas.html)
+2. Inside the newly-created file, add a [function](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-function.html) and inside of the body of the function, call the [`commands`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/commands/framework/CommandContainer.kt#L33) function. You will also need to pass the name of the category to the `commands` method
 
     ```kotlin
-    fun playCommands() = commands { }
+    fun playCommands() = commands("Play") { }
     ```
 3. Add the annotation `@CommandCategory` to the newly-created function, as this allows the command framework to detect this set of commands and seamlessly integrate them into Taiga
 
     ```kotlin
     @CommandCategory
-    fun playCommands() = commands { }
+    fun playCommands() = commands("Play") { }
     ```
-4. Declare a name of for the command categories, this is an attribute within the [`CommandSet`](https://github.com/woojiahao/Taiga/blob/master/src/main/kotlin/me/chill/commands/framework/CommandSet.kt) class and it will be used when categorizing and displaying the commands. If you do not specify the name, it will default to `Empty`
-
-    ```kotlin
-    @CommandCategory
-    fun playCommands() = commands { name = "Play" }
-    ```
-5. You have created a new command category called `Play` successfully, you are now ready to add new commands to this category
+4. You have created a new command category called `Play` successfully, you are now ready to add new commands to this category
 
 # Adding a new command
 All commands that are created will go within the `commands` lambda and follow the following syntax:
 ```kotlin
 @CommandCategory
-fun playCommands() = commands { 
-    name = "Play"
+fun playCommands() = commands("Play") { 
     command("roll") {
         expects() // this is used to highlight what arguments are needed for the command to work
         execute {
@@ -93,8 +86,7 @@ When creating commands, you will be needing to respond to the user, thus a utili
 
 ```kotlin
 @CommandCategory
-fun playCommands() = commands { 
-    name = "Play"
+fun playCommands() = commands("Play") { 
     command("roll") {
         expects() // this is used to highlight what arguments are needed for the command to work
         execute {
