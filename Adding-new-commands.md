@@ -11,6 +11,7 @@ When adding a new command, you might find that the command does not fit the them
 * Permissions
 * Utility
 * Moderation
+* Role
 
 If that is the case, you should create a new category to house similar commands so as to reduce the pollution of the other categories with unrelated commands:
 
@@ -64,7 +65,7 @@ command("help") {
 Some argument types can also take in optional arguments to create limits or ranges for the command
 ```kotlin
 command("nuke") {
-    expects(Integer(lowerRange = 0, upperRange = 1))
+    expects(Integer(lowerRange = 0, upperRange = 10))
 }
 ```
 
