@@ -68,7 +68,7 @@ command("nuke") {
 }
 ```
 
-You can also create your own argument types, a guide for doing so can be found [here]()
+You can also create your own argument types, a guide for doing so can be found [here](https://github.com/woojiahao/Taiga/wiki/Adding-new-commands#adding-a-new-argument-type)
 
 ## Retrieving command invocation information
 Each `Command` object holds onto the following pieces of information about the command invocation:
