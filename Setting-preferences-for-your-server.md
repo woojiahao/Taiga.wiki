@@ -1,0 +1,1 @@
+You can set preferences for Taiga for your server, these include customizing her welcome message, changing her prefix, editing the time multiplier and many more
