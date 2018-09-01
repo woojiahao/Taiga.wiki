@@ -1,46 +1,47 @@
 # Command list
-1. [ping](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#ping)
+1. [commands](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#commands)
 2. [help](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#help)
-3. [commands](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#commands)
-4. [invite](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#invite)
+3. [invite](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#invite)
+4. [ping](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#ping)
 5. [serverinfo](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#serverinfo)
 6. [source](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#source)
-
-## ping
-### Description
-Find out the ping of Taiga
-### Syntax
-```
-?ping
-```
-
-## help
-### Description
-Display more information about a command
-### Syntax
-```
-?help <command name>
-```
+7. [botinfo](https://github.com/woojiahao/Taiga/wiki/Commands-(Utility)#botinfo)
 
 ## commands
 ### Description
-Display all the available commands sorted into their categories
+Displays all the commands available to the user
 ### Syntax
 ```
 ?commands
 ```
 
+## help
+### Description
+Displays a help card for the user to learn more about a specific command
+### Syntax
+```
+?help { Command Name }
+```
+
 ## invite
 ### Description
-Display all Taiga related invite links, which include the [link](https://discordapp.com/oauth2/authorize?client_id=482340927709511682&scope=bot&permissions=8) to invite her to your server and the [link](https://discord.gg/xtDNfyw) to join the development server
+Displays all invite links related to me such as my development server and to invite me to your server
 ### Syntax
 ```
 ?invite
 ```
 
+## ping
+### Description
+Displays the ping for me
+### Syntax
+```
+?ping
+```
+
 ## serverinfo
 ### Description
-Displays the server's information
+Displays information about the server
 ### Syntax
 ```
 ?serverinfo
@@ -48,8 +49,16 @@ Displays the server's information
 
 ## source
 ### Description
-Displays all the links related to Taiga's source code
+Displays all links related to my source code
 ### Syntax
 ```
 ?source
+```
+
+## botinfo
+### Description
+Displays information about the bot
+### Syntax
+```
+?botinfo
 ```
