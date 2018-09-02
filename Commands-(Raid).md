@@ -1,14 +1,13 @@
-Commands (Raid)
 # Command list
-1. [setraidmessageduration](https://github.com/woojiahao/Taiga/wiki/Commands-(Ra                                                                 id)#setraidmessageduration)
-2. [getraidmessagelimit](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)                                                                 #getraidmessagelimit)
-3. [setraidmessagelimit](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)                                                                 #setraidmessagelimit)
-4. [getraidroleexcluded](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)                                                                 #getraidroleexcluded)
-5. [setraidroleexcluded](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)                                                                 #setraidroleexcluded)
-6. [getraidmessageduration](https://github.com/woojiahao/Taiga/wiki/Commands-(Ra                                                                 id)#getraidmessageduration)
-7. [viewraiders](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)#viewrai                                                                 ders)
-8. [freeraider](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)#freeraid                                                                 er)
-9. [freeallraiders](https://github.com/woojiahao/Taiga/wiki/Commands-(Raid)#free                                                                 allraiders)
+1. [setraidmessageduration](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#setraidmessageduration)
+2. [getraidmessagelimit](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#getraidmessagelimit)
+3. [setraidmessagelimit](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#setraidmessagelimit)
+4. [getraidroleexcluded](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#getraidroleexcluded)
+5. [setraidroleexcluded](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#setraidroleexcluded)
+6. [getraidmessageduration](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#getraidmessageduration)
+7. [viewraiders](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#viewraiders)
+8. [freeraider](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#freeraider)
+9. [freeallraiders](https://github.com/woojiahao/Taiga/wiki/Commands-%28Raid%29#freeallraiders)
 
 ## setraidmessageduration
 ### Description
@@ -44,7 +43,7 @@ Displays what roles are being excluded from raid filter
 
 ## setraidroleexcluded
 ### Description
-Sets the role that is being excluded from the raid filter, any role higher than                                                                  this is also automatically excluded
+Sets the role that is being excluded from the raid filter, any role higher than this is also automatically excluded
 ### Syntax
 ```
 ?setraidroleexcluded { Role ID }
