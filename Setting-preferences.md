@@ -2,11 +2,11 @@ Taiga provides users with the ability to customize how they want her to operate.
 
 You can view an overview of the preferences that Taiga has by using the `getpreferences` command.
 
-1. [Prefix]()
-2. [Channel Assignment]()
-3. [Raid Preferences]()
-4. [New Members On Join]()
-5. [Moderation]()
+1. [Prefix](https://github.com/woojiahao/Taiga/wiki/Setting-preferences#prefix)
+2. [Channel Assignment](https://github.com/woojiahao/Taiga/wiki/Setting-preferences#channel-assignment)
+3. [Raid Preferences](https://github.com/woojiahao/Taiga/wiki/Setting-preferences#raid-preferences)
+4. [New Members On Join](https://github.com/woojiahao/Taiga/wiki/Setting-preferences#new-members-on-join)
+5. [Moderation](https://github.com/woojiahao/Taiga/wiki/Setting-preferences#moderation)
 
 ## Prefix
 You can customize the prefix that you want Taiga to respond to on your server. The default is `?`.
