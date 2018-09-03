@@ -10,3 +10,5 @@ After that, you can begin to customize your preferences for her, a guide for doi
 
 # Command use
 All commands by default are only available to only the Owner and the people who hold the highest role in the server. If no roles are configured yet, it will default to making the commands available to everyone to use. 
+
+You can configure which commands are available to users by using the `setpermission` and `setpermissioncategory` commands
