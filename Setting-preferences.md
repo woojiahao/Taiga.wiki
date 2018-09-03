@@ -27,7 +27,7 @@ These channels can be set using `setlog`, `setjoin` and `setsuggestion` in each 
 By default, these channels will default to the default channel in the server, so it is ideal to change them before using Taiga.
 
 ## Raid Preferences
-These are the preferences used for raid control. Taiga's raid control system is explained in detail [here]()
+These are the preferences used for raid control. Taiga's raid control system is explained in detail [here](https://github.com/woojiahao/Taiga/wiki/Raid-control)
 
 1. **Raid Message Limit** - number of messages that can be sent within a period of time
 2. **Raid Message Duration** - how long user messages will be tracked
