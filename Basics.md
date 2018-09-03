@@ -2,7 +2,7 @@
 The default prefix to invoke Taiga is `?`, however, this can be customized for each server, by running the `setprefix` command.
 
 # Set up
-Run the `?setup` command to allow Taiga to create a `muted` role as well as include channel overrides for that role. The muted role is essential in performing user management and raid control. You can learn more about how Taiga handles user management and raid control [here]()
+Run the `?setup` command to allow Taiga to create a `muted` role as well as include channel overrides for that role. The muted role is essential in performing user management and raid control. You can learn more about how Taiga handles user management and raid control [here](https://github.com/woojiahao/Taiga/wiki/Raid-control)
 
 Next, move her bot role `Taiga` to the top of your roles list, or at least be above the roles you wish to be able to manage via Taiga as that is how Discord handles their permission system, the same will apply to the muted role, move above the roles you wish the mute to apply to.
 
