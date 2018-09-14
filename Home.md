@@ -1,1 +1,1 @@
-Nothing here
+Documentation has been moved to the [official website](https://woojiahao.github.io/Taiga)
